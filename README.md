@@ -1,2 +1,3 @@
 # hello-world
 Hello World Test
+#I am currently pursuing my master’s degree in Data Science at Boston University and earned my undergraduate degree from Howard University. For the past four years, I have worked as a reading teacher, where I developed strong analytical, communication, and problem-solving skills. My experience in education sparked my interest in using data to identify patterns, improve outcomes, and make informed decisions. I am passionate about technology, artificial intelligence, and data engineering. As I transition into the technology industry, I am eager to apply my technical knowledge, continue learning, and contribute to meaningful projects that solve real-world problems.
